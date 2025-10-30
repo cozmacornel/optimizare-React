@@ -34,7 +34,7 @@ function App() {
   return (
     <div className="App">
       <header>
-      <h1>Task Manager</h1>
+      <h1>Tasks Manager</h1>
       <p>Demonstratie pentru optimizare in React cu useMemo,
         useCallback, React.memo, useReducer</p>
       </header>
